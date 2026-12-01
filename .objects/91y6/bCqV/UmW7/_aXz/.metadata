@@ -1,0 +1,14 @@
+﻿{
+  "Name": "인증번호 전송",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "_aXzXPcc0kKv6hvLH2f5qQ",
+  "Reference": "9gCPFtxwPEib0nvbvV420Q/_aXzXPcc0kKv6hvLH2f5qQ",
+  "ParentRef": "9gCPFtxwPEib0nvbvV420Q/UmW7ES0YUkO1KeyguUpE_w",
+  "Created": "2026-11-30T05:05:00.5948738Z",
+  "Updated": "2026-11-30T05:05:00.5948738Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

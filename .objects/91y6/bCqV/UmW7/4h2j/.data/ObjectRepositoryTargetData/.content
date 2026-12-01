@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6W0gG59B6ESe-S8dND4AqQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="lcn.co.kr/session/login" DesignTimeRectangle="1021, 408, 75, 34" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='twoFAChkBtn' tag='BUTTON' /&gt;" Guid="cbc5f958-ea43-4c17-a244-464955c127ad" ScopeSelectorArgument="&lt;html app='chrome.exe' title='롯데이노베이트 SCM 포털' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6e94b464871eb58eb9bf230bb5c7c2a9.jpg" xmlns="">0_HgsWEIzM0CUSzSraT16dA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

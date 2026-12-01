@@ -1,0 +1,14 @@
+﻿{
+  "Name": "휴대전화 번호 인증(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "4lXbA6P55UCKYdu8gEg_kQ",
+  "Reference": "9gCPFtxwPEib0nvbvV420Q/4lXbA6P55UCKYdu8gEg_kQ",
+  "ParentRef": "9gCPFtxwPEib0nvbvV420Q/UmW7ES0YUkO1KeyguUpE_w",
+  "Created": "2026-11-30T05:05:27.8013302Z",
+  "Updated": "2026-11-30T05:05:27.8013302Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
