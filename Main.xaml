@@ -163,7 +163,7 @@
       <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="634,683" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1459,683" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:Int32" Default="0" Name="첫번째행인덱스" />
     </Sequence.Variables>
@@ -172,7 +172,7 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Flowchart sap:VirtualizedContainerService.HintSize="1165,656" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+    <Flowchart sap:VirtualizedContainerService.HintSize="1465,656" sap2010:WorkflowViewState.IdRef="Flowchart_1">
       <Flowchart.Variables>
         <Variable x:TypeArguments="x:String" Name="UploadToday" />
         <Variable x:TypeArguments="x:String" Name="screenshotpath" />
@@ -1164,7 +1164,7 @@
             <av:Size x:Key="ShapeSize">110,70</av:Size>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
-        <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="830,22881" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+        <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="830,31244.000000000004" sap2010:WorkflowViewState.IdRef="TryCatch_1">
           <TryCatch.Variables>
             <Variable x:TypeArguments="x:String" Name="popupText" />
           </TryCatch.Variables>
@@ -1174,7 +1174,7 @@
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
           <TryCatch.Try>
-            <Sequence DisplayName="시도" sap:VirtualizedContainerService.HintSize="828,21240" sap2010:WorkflowViewState.IdRef="Sequence_100">
+            <Sequence DisplayName="시도" sap:VirtualizedContainerService.HintSize="828,29603" sap2010:WorkflowViewState.IdRef="Sequence_100">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1302,7 +1302,7 @@
                             <uix:TargetAnchorable BrowserURL="lcn.co.kr/session/login;jsessionid=Nm6fV4n6DJXaKG1XnX2yI-ou1OBWeOKromAWi7cT.scmwas1" ContentHash="bHgeQJAlK0Wy5f9fEONqAA" DesignTimeRectangle="1108, 179, 64, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='www.lcn.co.kr 내용:' role='dialog' /&gt;&lt;ctrl name='확인' role='push button' /&gt;" Guid="29986f0a-f92e-4fa9-8089-f295268d3999" InformativeScreenshot="4709d16634c4a6e17d60489ab38c5040.jpg" Reference="9gCPFtxwPEib0nvbvV420Q/NBWOlTX9E0mFownFGsy7vQ" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='롯데이노베이트 SCM 포털 - Chrome' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                           </uix:NClick.Target>
                         </uix:NClick>
-                        <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" DisplayName="Do While" sap:VirtualizedContainerService.HintSize="724,2997" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_1" MaxIterations="10">
+                        <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" Condition="[targetMail Is Nothing AndAlso retryCount &lt; 12]" DisplayName="Do While" sap:VirtualizedContainerService.HintSize="724,2997" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_1" MaxIterations="10">
                           <ui:InterruptibleDoWhile.Body>
                             <Sequence DisplayName="본문" sap:VirtualizedContainerService.HintSize="486,2866" sap2010:WorkflowViewState.IdRef="Sequence_202">
                               <Sequence.Variables>
@@ -1438,9 +1438,6 @@
                               </If>
                             </Sequence>
                           </ui:InterruptibleDoWhile.Body>
-                          <ui:InterruptibleDoWhile.Condition>
-                            <VisualBasicValue x:TypeArguments="x:Boolean" DisplayName="Visual basic value" ExpressionText="targetMail Is Nothing AndAlso retryCount &lt; 12" />
-                          </ui:InterruptibleDoWhile.Condition>
                         </ui:InterruptibleDoWhile>
                         <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="724,123" sap2010:WorkflowViewState.IdRef="WriteLine_9" Text="로그인 성공" />
                         <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="724,57" sap2010:WorkflowViewState.IdRef="CommentOut_32">
@@ -1634,14 +1631,14 @@
                   </uix:NApplicationCard.TargetApp>
                 </uix:NApplicationCard>
               </Sequence>
-              <Sequence DisplayName="엑셀다운" sap:VirtualizedContainerService.HintSize="794,57" sap2010:WorkflowViewState.IdRef="Sequence_158">
+              <Sequence DisplayName="엑셀다운" sap:VirtualizedContainerService.HintSize="794,4492" sap2010:WorkflowViewState.IdRef="Sequence_158">
                 <Sequence.Variables>
                   <Variable x:TypeArguments="x:String" Name="Today" />
                 </Sequence.Variables>
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                    <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
                 <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" ContinueOnError="True" DisplayName="Chrome 유통 SCM" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="688,4400" sap2010:WorkflowViewState.IdRef="NApplicationCard_19" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" ScopeGuid="9471d7ed-ff2f-4b4d-97fa-64b5063d35ee" Version="V2">
@@ -1818,7 +1815,7 @@
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
                               <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="616,123" sap2010:WorkflowViewState.IdRef="WriteLine_10" Text="조회된 데이터가 없으므로 작업을 종료합니다." />
-                              <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="FilePaths" Body="EDI 조회된 데이터가 없으므로 작업을 종료합니다." ConnectionId="43152e0b-693b-45cd-9784-43d57bb09751" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="616,398" sap2010:WorkflowViewState.IdRef="SendMail_14" IgnoreCRL="False" IsBodyHtml="False" SecureConnection="Auto" Subject="[RPA 알림] 롯데마트 수주내역 없음" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
+                              <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="FilePaths" Body="EDI 조회된 데이터가 없으므로 작업을 종료합니다." ConnectionId="7a05dddc-7d4e-47df-9f22-7c1b57925425" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="616,398" sap2010:WorkflowViewState.IdRef="SendMail_14" IgnoreCRL="False" IsBodyHtml="False" SecureConnection="Auto" Subject="[RPA 알림] 롯데마트 수주내역 없음" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
                                 <ui:SendMail.AttachmentsBackup>
                                   <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="FilePaths">
                                     <usau:BackupSlot.BackupValues>
@@ -1848,7 +1845,7 @@
                                 </Assign.Value>
                               </Assign>
                               <ui:KillProcess ContinueOnError="{x:Null}" Process="{x:Null}" AppliesTo="All" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="KillProcess_4" ProcessName="[Process]" />
-                              <TerminateWorkflow DisplayName="Terminate Workflow" sap:VirtualizedContainerService.HintSize="416,113.6" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_3" Reason="TMW:조회된 데이터가 없으므로 작업을 종료합니다." />
+                              <TerminateWorkflow DisplayName="Terminate Workflow" sap:VirtualizedContainerService.HintSize="616,114" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_3" Reason="TMW:조회된 데이터가 없으므로 작업을 종료합니다." />
                             </Sequence>
                           </uix:NCheckState.IfNotExists>
                           <uix:NCheckState.Target>
@@ -1991,7 +1988,7 @@
                   </ueab:ExcelProcessScopeX.Body>
                 </ueab:ExcelProcessScopeX>
               </Sequence>
-              <Sequence DisplayName="ERP 로그인 및 주문 업로드" sap:VirtualizedContainerService.HintSize="794,10971" sap2010:WorkflowViewState.IdRef="Sequence_182">
+              <Sequence DisplayName="ERP 로그인 및 주문 업로드" sap:VirtualizedContainerService.HintSize="794,14899" sap2010:WorkflowViewState.IdRef="Sequence_182">
                 <Sequence.Variables>
                   <Variable x:TypeArguments="x:String" Name="variable2" />
                   <Variable x:TypeArguments="x:String" Name="errorscreen" />
@@ -2022,13 +2019,13 @@
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:CommentOut>
                 <ui:KillProcess ContinueOnError="{x:Null}" Process="{x:Null}" AppliesTo="All" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="688,175" sap2010:WorkflowViewState.IdRef="KillProcess_19" ProcessName="neoweb" />
-                <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="ERP iU" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="688,10647" sap2010:WorkflowViewState.IdRef="NApplicationCard_33" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Always]" ScopeGuid="26a7d0d5-c4f8-447d-ac4d-59039a9993dc" Version="V2" WindowResize="Maximize">
+                <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="ERP iU" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="688,14575" sap2010:WorkflowViewState.IdRef="NApplicationCard_33" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Always]" ScopeGuid="26a7d0d5-c4f8-447d-ac4d-59039a9993dc" Version="V2" WindowResize="Maximize">
                   <uix:NApplicationCard.Body>
                     <ActivityAction x:TypeArguments="x:Object">
                       <ActivityAction.Argument>
                         <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                       </ActivityAction.Argument>
-                      <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="686,10400" sap2010:WorkflowViewState.IdRef="Sequence_195">
+                      <Sequence DisplayName="실행" sap:VirtualizedContainerService.HintSize="686,14328" sap2010:WorkflowViewState.IdRef="Sequence_195">
                         <Sequence.Variables>
                           <Variable x:TypeArguments="x:String" Name="variable1" />
                           <Variable x:TypeArguments="x:Boolean" Name="isSuccess" />
@@ -2622,9 +2619,9 @@
                         <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,257" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_67" InteractionMode="HardwareEvents" ScopeIdentifier="26a7d0d5-c4f8-447d-ac4d-59039a9993dc" Shortcuts="[d(hk)][d(alt)]n[u(alt)][u(hk)]" Version="V5" />
                         <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,257" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_68" InteractionMode="HardwareEvents" ScopeIdentifier="26a7d0d5-c4f8-447d-ac4d-59039a9993dc" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5" />
                         <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayAfter="10" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,257" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_69" InteractionMode="HardwareEvents" ScopeIdentifier="26a7d0d5-c4f8-447d-ac4d-59039a9993dc" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5" />
-                        <uix:NCheckState DelayBefore="10" DisplayName="Check App State 'ERP iU(1)'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,2846" sap2010:WorkflowViewState.IdRef="NCheckState_28" ScopeIdentifier="26a7d0d5-c4f8-447d-ac4d-59039a9993dc" Timeout="5" Version="V5">
+                        <uix:NCheckState DelayBefore="10" DisplayName="Check App State 'ERP iU(1)'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,4017" sap2010:WorkflowViewState.IdRef="NCheckState_28" ScopeIdentifier="26a7d0d5-c4f8-447d-ac4d-59039a9993dc" Timeout="5" Version="V5">
                           <uix:NCheckState.IfExists>
-                            <Sequence DisplayName="타겟이 나타남" sap:VirtualizedContainerService.HintSize="650,1584" sap2010:WorkflowViewState.IdRef="Sequence_186">
+                            <Sequence DisplayName="타겟이 나타남" sap:VirtualizedContainerService.HintSize="650,1615" sap2010:WorkflowViewState.IdRef="Sequence_186">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -2667,7 +2664,7 @@
                                 </Assign.Value>
                               </Assign>
                               <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="LogMessage_15" Level="Info" Message="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;})]" />
-                              <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="FilePaths" AttachmentsCollection="[New String() {errorscreen,latestFile}]" Body="[mailBody2]" ConnectionId="43152e0b-693b-45cd-9784-43d57bb09751" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="616,353" sap2010:WorkflowViewState.IdRef="SendMail_24" IgnoreCRL="False" IsBodyHtml="False" SecureConnection="Auto" Subject="[mailSubject2]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;,&quot;sales3team@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
+                              <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="FilePaths" AttachmentsCollection="[New String() {errorscreen,latestFile}]" Body="[mailBody2]" ConnectionId="7a05dddc-7d4e-47df-9f22-7c1b57925425" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="616,384" sap2010:WorkflowViewState.IdRef="SendMail_24" IgnoreCRL="False" IsBodyHtml="False" SecureConnection="Auto" Subject="[mailSubject2]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;,&quot;sales3team@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
                                 <ui:SendMail.AttachmentsBackup>
                                   <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="FilePaths">
                                     <usau:BackupSlot.BackupValues>
@@ -2691,7 +2688,7 @@
                             </Sequence>
                           </uix:NCheckState.IfExists>
                           <uix:NCheckState.IfNotExists>
-                            <Sequence DisplayName="타겟이 나타나지 않음" sap:VirtualizedContainerService.HintSize="650,949" sap2010:WorkflowViewState.IdRef="Sequence_191">
+                            <Sequence DisplayName="타겟이 나타나지 않음" sap:VirtualizedContainerService.HintSize="650,2057" sap2010:WorkflowViewState.IdRef="Sequence_191">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -2741,15 +2738,15 @@
                                 </uix:NGetText.Target>
                               </uix:NGetText>
                               <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="LogMessage_16" Message="[popupText]" />
-                              <If Condition="[popupText.Contains(&quot;저장&quot;)]" sap:VirtualizedContainerService.HintSize="452,1146" sap2010:WorkflowViewState.IdRef="If_5">
+                              <If Condition="[popupText.Contains(&quot;저장&quot;)]" sap:VirtualizedContainerService.HintSize="616,1156" sap2010:WorkflowViewState.IdRef="If_5">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                    <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                                 <If.Then>
-                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,982" sap2010:WorkflowViewState.IdRef="Sequence_189">
+                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,969" sap2010:WorkflowViewState.IdRef="Sequence_189">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -2776,7 +2773,7 @@
                                       </Assign.Value>
                                     </Assign>
                                     <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_17" Message="[&quot;To = &quot; + String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;})]" />
-                                    <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="FilePaths" Body="[mailBody]" ConnectionId="43152e0b-693b-45cd-9784-43d57bb09751" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="416,397" sap2010:WorkflowViewState.IdRef="SendMail_29" IgnoreCRL="False" IsBodyHtml="False" SecureConnection="Auto" Subject="[mailSubject]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;,&quot;sales3team@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
+                                    <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="FilePaths" Body="[mailBody]" ConnectionId="7a05dddc-7d4e-47df-9f22-7c1b57925425" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="416,384" sap2010:WorkflowViewState.IdRef="SendMail_29" IgnoreCRL="False" IsBodyHtml="False" SecureConnection="Auto" Subject="[mailSubject]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;,&quot;sales3team@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
                                       <ui:SendMail.AttachmentsBackup>
                                         <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="FilePaths">
                                           <usau:BackupSlot.BackupValues>
@@ -2806,7 +2803,7 @@
                                   </Sequence>
                                 </If.Then>
                                 <If.Else>
-                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,1614.9999999999998" sap2010:WorkflowViewState.IdRef="Sequence_190">
+                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_190">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -3356,7 +3353,7 @@
                     </Assign.Value>
                   </Assign>
                   <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="794,175" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;})]" />
-                  <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="FilePaths" AttachmentsCollection="[New String() {screenshotpath,latestFile1}]" Body="[mailBody2]" ConnectionId="43152e0b-693b-45cd-9784-43d57bb09751" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="794,393" sap2010:WorkflowViewState.IdRef="SendMail_13" IgnoreCRL="False" IsBodyHtml="False" SecureConnection="Auto" Subject="[mailSubject2]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;,&quot;sales3team@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
+                  <ui:SendMail Bcc="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" Email="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" Password="{x:Null}" Port="{x:Null}" ReplyTo="{x:Null}" ResourceAttachmentList="{x:Null}" ResourceAttachments="{x:Null}" Result="{x:Null}" SecurePassword="{x:Null}" Server="{x:Null}" TimeoutMS="{x:Null}" UseOAuth="{x:Null}" Action="Forward" AttachmentInputMode="FilePaths" AttachmentsCollection="[New String() {screenshotpath,latestFile1}]" Body="[mailBody2]" ConnectionId="7a05dddc-7d4e-47df-9f22-7c1b57925425" ConnectionMode="IntegrationService" CreatedAfterSolutionSupport="True" DisplayName="Send SMTP Email" EnableSSL="True" sap:VirtualizedContainerService.HintSize="794,393" sap2010:WorkflowViewState.IdRef="SendMail_13" IgnoreCRL="False" IsBodyHtml="False" SecureConnection="Auto" Subject="[mailSubject2]" To="[String.Join(&quot;, &quot;, New String() {&quot;bora_it@boratr.co.kr&quot;, &quot;viva@boratr.co.kr&quot;,&quot;sales3team@boratr.co.kr&quot;})]" UseISConnection="True" UseRichTextEditor="True">
                     <ui:SendMail.AttachmentsBackup>
                       <usau:BackupSlot x:TypeArguments="umame:AttachmentInputMode" StoredValue="FilePaths">
                         <usau:BackupSlot.BackupValues>
